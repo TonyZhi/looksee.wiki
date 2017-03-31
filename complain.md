@@ -13,7 +13,7 @@ After hearing my friend's experience, I didn't have time express my anger, becau
 ### awful experience of overcoming the bugs on https://www.lookseewellington.co.nz
 I suddenly realized that not getting response mail might be your program's fault! However, I dont have time to complain and I commenced to present my own profile.
 
-#### everything went on well at first, but failed to submit
+#### What I suffered
 ![failed-to-submit](https://lh3.googleusercontent.com/-Av0sNlSKt5_3B-Closr9yXdP9z3mQb6O8DYfjfZKsWz8e4w4rbHJRbLjFolhtYa5jzZzsuW4zUPAoI=w2876-h1328-rw)
 
 #### Jquery issue prevent from proceeding
@@ -22,3 +22,6 @@ I suddenly realized that not getting response mail might be your program's fault
 ![chrome-jquery-bug](https://lh6.googleusercontent.com/spkS2kdR0w4szyn1u-gXY9O4tEY3Chd3mYqbdkLEk8JkHHywBV5un-yf7Esm6ibdVjwkMZMnz3Th8_c=w2876-h1328-rw)
 
 I bet this bug would certainly not allow anyone to go on.
+
+## How I solved the problem
+I tried safari/chrome/firefox and even IE, all occurred the same problem! I could not even clearly read the questions! Finally I found out that submit requests still can be processed normally! So With the help of the chrome dev-tool, I hid the sidebar and went on to fulfill the profile!
