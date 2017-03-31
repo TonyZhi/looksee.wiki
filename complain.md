@@ -1,7 +1,7 @@
 
 ### Dear friends of Looksee program:
 
-I'm writing this to ask you to evaluate my request because it was not my fault that i failed to submit my profile in time.
+I'm writing this to ask you to evaluate my profile because it was not my fault that i failed to submit my profile in time.
 
 ### Intention expressed but didn't get any information about further actions
 I submitted my first intention using jingjingzhi@gmail.com at the beginning of this month(March/2017), but failed to get any response. You may argue that your response email might have been placed into the junk folder by GMail. Despite checking every skeptical settings and spam email folder in GMail, I got nothing. However, I did not give up, and tried submitting my second intention using 16357336@qq.com one week later, again, I got nothing from you. I did the same checking in qq mail. 
@@ -10,7 +10,7 @@ I felt like being cheated and started to assume that the Looksee program might b
 
 After hearing my friend's experience, I didn't have time express my anger, because your due time is 20:00 PM on 30/03/2017, I was certainly unable to catch up the Looksee program train!
 
-### awful experience of overcoming the bugs on https://www.lookseewellington.co.nz
+## awful experience on https://www.lookseewellington.co.nz
 I suddenly realized that not getting response mail might be your program's fault! However, I dont have time to complain and I commenced to present my own profile.
 
 #### What I suffered
@@ -23,5 +23,8 @@ I suddenly realized that not getting response mail might be your program's fault
 
 I bet this bug would certainly not allow anyone to go on.
 
-## How I solved the problem
+### How I solved the problem
 I tried safari/chrome/firefox and even IE, all occurred the same problem! I could not even clearly read the questions! Finally I found out that submit requests still can be processed normally! So With the help of the chrome dev-tool, I hid the sidebar and went on to fulfill the profile!
+![sidebar1](https://lh6.googleusercontent.com/aBroeX9ymed8dKEZIChzkS79CMJCPwFwWx1PZtY3Mx_uupIX7G6_88Db7VepW-zN_OHGMUjKRIPzmyk=w2876-h1324-rw)
+
+![sidebar2](https://lh6.googleusercontent.com/WW6MgVQr3vwegTQMczHsjSebwHC-85tlUGUpquwF0sRbPQqNRAKJ3wj7ei2aeCRFOvPq50-YW0U0NW0=w2876-h1324-rw)
