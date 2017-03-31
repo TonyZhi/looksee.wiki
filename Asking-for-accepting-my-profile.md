@@ -1,7 +1,7 @@
 
 ### Dear friends of Looksee program:
 
-I'm writing this to ask you to evaluate my profile because it was not my fault that i failed to submit my profile in time.
+# I'm writing this to ask you to evaluate my profile because it was not my fault that i failed to submit my profile in time.
 
 ### Intention expressed but didn't get any information about further actions
 I submitted my first intention using jingjingzhi@gmail.com at the beginning of this month(March/2017), but failed to get any response. You may argue that your response email might have been placed into the junk folder by GMail. Despite checking every skeptical settings and spam email folder in GMail, I got nothing. However, I did not give up, and tried submitting my second intention using 16357336@qq.com one week later, again, I got nothing from you. I did the same checking in qq mail. 
@@ -28,3 +28,7 @@ I tried safari/chrome/firefox and even IE, all occurred the same problem! I coul
 ![sidebar1](https://lh6.googleusercontent.com/aBroeX9ymed8dKEZIChzkS79CMJCPwFwWx1PZtY3Mx_uupIX7G6_88Db7VepW-zN_OHGMUjKRIPzmyk=w2876-h1324-rw)
 
 ![sidebar2](https://lh6.googleusercontent.com/WW6MgVQr3vwegTQMczHsjSebwHC-85tlUGUpquwF0sRbPQqNRAKJ3wj7ei2aeCRFOvPq50-YW0U0NW0=w2876-h1324-rw)
+
+
+## After all of these steps, the time had elapsed! I hope you would not want to miss a guy like me. 
+Thanks.
